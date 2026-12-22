@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F8E4C5;
+  --color-peach: #F4C49B;
+  --color-burnt-orange: #C94D20;
+  --color-terracotta: #B95B35;
+  --color-chocolate: #3A1D13;
+  --color-amber: #E99A37;
+  --color-rust: #71351F;
+  --color-golden: #E6B45D;
+
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: "Caveat", cursive;
+}
+
+:root {
+  --bg-base: #F8E4C5;
+  --bg-vignette: #F2D3A7;
+  --ink-primary: #3A1D13;
+  --ink-secondary: #5E2D1B;
+  --paper-shadow: rgba(58, 29, 19, 0.14);
+}
+
+html[data-theme="lamplight"] {
+  --bg-base: #EED0A7;
+  --bg-vignette: #DDB17E;
+  --ink-primary: #2F150C;
+  --ink-secondary: #542717;
+  --paper-shadow: rgba(47, 21, 12, 0.22);
+}
+
+html {
+  background-color: var(--bg-base);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-base);
+  color: var(--ink-primary);
+  overflow-x: hidden;
+  transition: background-color 0.45s ease, color 0.45s ease;
+}
+
+/* Subtle paper grain overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.032;
+  background-image: radial-gradient(var(--ink-primary) 0.5px, transparent 0.5px);
+  background-size: 4px 4px;
+}
+
+::selection {
+  background-color: rgba(201, 77, 32, 0.22);
+  color: #3A1D13;
+}
+
+.hero-backdrop {
+  background: radial-gradient(
+    ellipse 85% 75% at 50% 42%,
+    var(--bg-base) 0%,
+    var(--bg-vignette) 100%
+  );
+}
+
+.sunlight-beam {
+  background: linear-gradient(
+    122deg,
+    rgba(255, 244, 222, 0.58) 0%,
+    rgba(233, 154, 55, 0.16) 38%,
+    rgba(248, 228, 197, 0) 72%
+  );
+  transform: rotate(-8deg);
+  filter: blur(18px);
+}
+
+.ambient-glow {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(233, 154, 55, 0.2) 0%,
+    rgba(244, 196, 155, 0) 70%
+  );
+}
+
+.paper-card {
+  background: linear-gradient(165deg, #fffaf0 0%, #f8e8ce 100%);
+  box-shadow:
+    0 12px 26px -10px var(--paper-shadow),
+    0 2px 4px rgba(58, 29, 19, 0.06);
+  border: 1px solid rgba(113, 53, 31, 0.1);
+}
+
+.masking-tape {
+  background: linear-gradient(
+    180deg,
+    rgba(230, 180, 93, 0.62) 0%,
+    rgba(230, 180, 93, 0.44) 100%
+  );
+  box-shadow: 0 1px 2px rgba(58, 29, 19, 0.12);
+  backdrop-filter: blur(1px);
+}
+
+.text-highlight {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.text-highlight::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: 0.06em;
+  height: 0.28em;
+  background: linear-gradient(90deg, rgba(230, 180, 93, 0.88), rgba(233, 154, 55, 0.72));
+  border-radius: 999px;
+  z-index: -1;
+  transform: rotate(-0.6deg);
+}
+
+/* Gentle steam rise */
+@keyframes steamRise {
+  0% {
+    transform: translateY(0px);
+    opacity: 0.52;
+  }
+  100% {
+    transform: translateY(-6px);
+    opacity: 0.16;
+  }
+}
+
+.steam-line {
+  animation: steamRise 3.8s ease-in-out infinite alternate;
+}
+
+/* Soft desk lamp ambient pulse */
+@keyframes lampPulse {
+  0%,
+  100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 0.94;
+  }
+}
+
+.lamp-beam-ambient {
+  animation: lampPulse 5.2s ease-in-out infinite;
+}
+
+html[data-theme="lamplight"] .lamp-beam-ambient {
+  opacity: 1 !important;
+}
+
+/* Gentle sticky note sway */
+@keyframes noteSway {
+  0%,
+  100% {
+    transform: rotate(-2.4deg);
+  }
+  50% {
+    transform: rotate(1.6deg);
+  }
+}
+
+.sway-slow {
+  transform-origin: top center;
+  animation: noteSway 6.4s ease-in-out infinite;
+}
+
+/* Infinite marquee animations */
+@keyframes marqueeLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marqueeRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marqueeLeft 28s linear infinite;
+}
+
+.marquee-right {
+  display: flex;
+  width: max-content;
+  animation: marqueeRight 32s linear infinite;
+}
+
+.marquee-track:hover .marquee-left,
+.marquee-track:hover .marquee-right {
+  animation-play-state: paused;
+}
+
+/* Subtle blink for developer character */
+@keyframes softBlink {
+  0%, 92%, 100% {
+    transform: scaleY(1);
+  }
+  95% {
+    transform: scaleY(0.12);
+  }
+}
+
+.char-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: softBlink 4.6s ease-in-out infinite;
+}
+
+/* Subtle forge radio needle wobble */
+@keyframes needlePulse {
+  0%, 100% { transform: rotate(-18deg); }
+  50% { transform: rotate(14deg); }
+}
+
+.forge-needle {
+  transform-origin: 50% 85%;
+  animation: needlePulse 3.2s ease-in-out infinite;
+}
+
+/* Wing flutter for bird */
+@keyframes birdBob {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-5px) rotate(-2deg); }
+}
+
+.bird-bob {
+  animation: birdBob 3.4s ease-in-out infinite;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .steam-line,
+  .lamp-beam-ambient,
+  .sway-slow,
+  .marquee-left,
+  .marquee-right,
+  .char-eye,
+  .forge-needle,
+  .bird-bob {
+    animation: none !important;
+  }
+}
