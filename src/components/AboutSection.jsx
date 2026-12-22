@@ -161,12 +161,12 @@ export default function AboutSection() {
                 </div>
                 <div>
                   <p className="text-[10.5px] font-bold uppercase tracking-[0.1em] text-rust/75 m-0">
-                    Internship
+                    Current Role
                   </p>
                   <p className="text-[14px] font-bold text-chocolate m-0 mt-0.5">
                     Palm Infotech (Aqentiss)
                   </p>
-                  <p className="text-[12px] text-chocolate/65 m-0">6-mo On-site MERN Intern</p>
+                  <p className="text-[12px] text-chocolate/65 m-0">Intern Aug 2025 · Full-Time Jan 2026</p>
                 </div>
               </div>
 
@@ -185,7 +185,7 @@ export default function AboutSection() {
                   <p className="text-[14px] font-bold text-chocolate m-0 mt-0.5">
                     Reliance Industries
                   </p>
-                  <p className="text-[12px] text-chocolate/65 m-0">Vocational Trainee, IT</p>
+                  <p className="text-[12px] text-chocolate/65 m-0">May – Jul 2025 · Security Gate</p>
                 </div>
               </div>
 
@@ -198,9 +198,9 @@ export default function AboutSection() {
                     Studying
                   </p>
                   <p className="text-[14px] font-bold text-chocolate m-0 mt-0.5">
-                    MCA · UTU
+                    MCA · UTU (2028)
                   </p>
-                  <p className="text-[12px] text-chocolate/65 m-0">B.Sc. IT · 8.7 CGPA</p>
+                  <p className="text-[12px] text-chocolate/65 m-0">B.Sc. IT · 8.65/10 CGPA</p>
                 </div>
               </div>
 

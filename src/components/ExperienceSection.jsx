@@ -70,8 +70,8 @@ export default function ExperienceSection() {
             so far.
           </h2>
           <p className="mt-3 text-[16px] text-chocolate/75">
-            From industrial IT training and B.Sc. IT to on-site MERN engineering, hackathon
-            finals, and teaching developers online.
+            From Reliance Industries training and B.Sc. IT (8.65/10) to full-time MERN
+            development at Palm Infotech, national hackathon rankings, and teaching online.
           </p>
         </motion.div>
 

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion } from 'motion/react';
 import {
   Mail,
+  Phone,
   FileText,
   Check,
   Copy,
@@ -97,8 +98,15 @@ export default function ContactSection() {
             </button>
           </div>
 
-          {/* Direct social + resume row */}
+          {/* Direct social + phone + resume row */}
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href={profile.contact.phoneHref}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FFF7E8]/85 border border-rust/18 text-[14px] font-semibold text-chocolate hover:bg-burnt-orange hover:text-cream hover:border-burnt-orange transition-colors"
+            >
+              <Phone className="w-4 h-4" />
+              {profile.contact.phone}
+            </a>
             <a
               href={profile.contact.github}
               target="_blank"

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import {
+  Code2,
   Layout,
   Server,
   Database,
@@ -12,6 +13,7 @@ import {
 import { toolkitDomains, projects } from '../data/portfolioData';
 
 const iconMap = {
+  code: Code2,
   layout: Layout,
   server: Server,
   database: Database,

@@ -34,30 +34,110 @@ function ProjectArtwork({ type }) {
           <polygon points="352,72 396,86 364,96 360,108" fill="#FFF9EE" stroke="#3A1D13" strokeWidth="2.4" strokeLinejoin="round" />
         </svg>
       );
-    case 'creator':
+    case 'scamshield':
       return (
         <svg viewBox="0 0 560 250" className="w-full h-full object-cover" aria-hidden="true">
           <rect width="560" height="250" fill="#F2D7B4" />
-          {/* Sidebar */}
-          <rect x="34" y="28" width="108" height="194" rx="14" fill="#3A1D13" />
-          <rect x="52" y="52" width="72" height="10" rx="5" fill="#E6B45D" />
-          <rect x="52" y="78" width="56" height="8" rx="4" fill="#F8E4C5" opacity="0.4" />
-          <rect x="52" y="100" width="64" height="8" rx="4" fill="#C94D20" />
-          <rect x="52" y="122" width="50" height="8" rx="4" fill="#F8E4C5" opacity="0.35" />
-          {/* Main panel */}
-          <rect x="158" y="28" width="368" height="194" rx="14" fill="#FFF9EE" stroke="#3A1D13" strokeWidth="2.4" />
-          {/* KPI pills */}
-          <rect x="178" y="48" width="100" height="46" rx="10" fill="#F8E4C5" stroke="#71351F" strokeWidth="1.5" />
-          <rect x="292" y="48" width="100" height="46" rx="10" fill="#F4C49B" stroke="#71351F" strokeWidth="1.5" />
-          <rect x="406" y="48" width="100" height="46" rx="10" fill="#E6B45D" opacity="0.55" stroke="#71351F" strokeWidth="1.5" />
-          {/* Bar chart */}
-          <rect x="188" y="160" width="28" height="40" rx="6" fill="#E6B45D" />
-          <rect x="230" y="138" width="28" height="62" rx="6" fill="#E99A37" />
-          <rect x="272" y="118" width="28" height="82" rx="6" fill="#C94D20" />
-          <rect x="314" y="148" width="28" height="52" rx="6" fill="#B95B35" />
-          <rect x="356" y="112" width="28" height="88" rx="6" fill="#3A1D13" />
-          <rect x="398" y="130" width="28" height="70" rx="6" fill="#C94D20" opacity="0.8" />
-          <rect x="440" y="106" width="28" height="94" rx="6" fill="#E99A37" />
+          {/* Shield */}
+          <path d="M168 42 L248 70 V126 C248 172 212 204 168 218 C124 204 88 172 88 126 V70 Z" fill="#3A1D13" stroke="#C94D20" strokeWidth="4" strokeLinejoin="round" />
+          <path d="M168 62 L226 83 V125 C226 158 200 183 168 195 C136 183 110 158 110 125 V83 Z" fill="#C94D20" opacity="0.22" />
+          <path d="M142 128 L160 146 L196 106" fill="none" stroke="#E6B45D" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+          {/* Risk score panel */}
+          <g transform="translate(278,52)">
+            <rect width="234" height="146" rx="16" fill="#FFF9EE" stroke="#3A1D13" strokeWidth="2.6" />
+            <text x="20" y="34" fill="#71351F" fontSize="11" fontWeight="700" letterSpacing="1.5">RISK ANALYSIS · 0–100</text>
+            <rect x="20" y="48" width="194" height="14" rx="7" fill="#F4C49B" />
+            <rect x="20" y="48" width="142" height="14" rx="7" fill="#C94D20" />
+            <text x="20" y="92" fill="#3A1D13" fontFamily="Georgia,serif" fontWeight="700" fontSize="28">74 / 100</text>
+            <rect x="148" y="72" width="66" height="24" rx="12" fill="#E99A37" opacity="0.3" />
+            <text x="181" y="88" textAnchor="middle" fill="#C94D20" fontSize="11" fontWeight="700">Flagged</text>
+            <rect x="20" y="110" width="184" height="8" rx="4" fill="#3A1D13" opacity="0.16" />
+            <rect x="20" y="126" width="142" height="8" rx="4" fill="#C94D20" opacity="0.45" />
+          </g>
+        </svg>
+      );
+    case 'airquality':
+      return (
+        <svg viewBox="0 0 560 250" className="w-full h-full object-cover" aria-hidden="true">
+          <rect width="560" height="250" fill="#EFE4C9" />
+          {/* Soft city skyline */}
+          <rect x="44" y="140" width="46" height="110" rx="4" fill="#B95B35" opacity="0.25" />
+          <rect x="98" y="108" width="56" height="142" rx="4" fill="#71351F" opacity="0.28" />
+          <rect x="162" y="128" width="42" height="122" rx="4" fill="#C94D20" opacity="0.22" />
+          <rect x="378" y="116" width="54" height="134" rx="4" fill="#7EA04E" opacity="0.3" />
+          <rect x="442" y="92" width="64" height="158" rx="4" fill="#4F6E2B" opacity="0.26" />
+          {/* Floating leaf waves */}
+          <path d="M40 78 Q180 42 320 82 T520 56" fill="none" stroke="#7EA04E" strokeWidth="3.2" strokeLinecap="round" strokeDasharray="8 6" />
+          {/* Center AQI gauge card */}
+          <g transform="translate(182,42)">
+            <rect width="196" height="168" rx="20" fill="#FFF9EE" stroke="#3A1D13" strokeWidth="2.8" />
+            <text x="98" y="34" textAnchor="middle" fill="#71351F" fontSize="11" fontWeight="700" letterSpacing="1.4">LIVE CPCB AQI</text>
+            <circle cx="98" cy="94" r="42" fill="none" stroke="#EED0A7" strokeWidth="10" />
+            <path d="M62 116 A42 42 0 1 1 134 74" fill="none" stroke="#6B8E3D" strokeWidth="10" strokeLinecap="round" />
+            <text x="98" y="98" textAnchor="middle" fill="#3A1D13" fontFamily="Georgia,serif" fontWeight="700" fontSize="26">68</text>
+            <text x="98" y="114" textAnchor="middle" fill="#6B8E3D" fontSize="10" fontWeight="700">GOOD</text>
+            <rect x="34" y="138" width="128" height="18" rx="9" fill="#7EA04E" opacity="0.2" />
+            <text x="98" y="151" textAnchor="middle" fill="#4F6E2B" fontSize="10" fontWeight="700">92 Tests Passing</text>
+          </g>
+        </svg>
+      );
+    case 'suratgym':
+      return (
+        <svg viewBox="0 0 560 250" className="w-full h-full object-cover" aria-hidden="true">
+          <rect width="560" height="250" fill="#2D150D" />
+          {/* Subtle grid */}
+          <line x1="0" y1="84" x2="560" y2="84" stroke="#E6B45D" opacity="0.08" />
+          <line x1="0" y1="168" x2="560" y2="168" stroke="#E6B45D" opacity="0.08" />
+          {/* Swagger API panel */}
+          <g transform="translate(46,38)">
+            <rect width="468" height="174" rx="16" fill="#3A1D13" stroke="#71351F" strokeWidth="2.5" />
+            <text x="24" y="34" fill="#E6B45D" fontFamily="monospace" fontSize="12" fontWeight="700">NestJS · TypeORM · MySQL · Swagger</text>
+            {/* Endpoints */}
+            <rect x="24" y="52" width="420" height="28" rx="8" fill="#FFF9EE" fillOpacity="0.08" />
+            <rect x="32" y="58" width="52" height="16" rx="4" fill="#7EA04E" />
+            <text x="58" y="69.5" textAnchor="middle" fill="#FFF9EE" fontSize="9.5" fontWeight="700">POST</text>
+            <text x="96" y="70" fill="#F8E4C5" fontFamily="monospace" fontSize="11">/api/bookings/create</text>
+            <text x="428" y="70" textAnchor="end" fill="#E6B45D" fontSize="10" fontWeight="600">Admin</text>
+
+            <rect x="24" y="88" width="420" height="28" rx="8" fill="#FFF9EE" fillOpacity="0.08" />
+            <rect x="32" y="94" width="52" height="16" rx="4" fill="#E99A37" />
+            <text x="58" y="105.5" textAnchor="middle" fill="#2D150D" fontSize="9.5" fontWeight="700">GET</text>
+            <text x="96" y="106" fill="#F8E4C5" fontFamily="monospace" fontSize="11">/api/attendance/daily</text>
+            <text x="428" y="106" textAnchor="end" fill="#F4C49B" fontSize="10" fontWeight="600">Trainer</text>
+
+            <rect x="24" y="124" width="420" height="28" rx="8" fill="#FFF9EE" fillOpacity="0.08" />
+            <rect x="32" y="130" width="52" height="16" rx="4" fill="#C94D20" />
+            <text x="58" y="141.5" textAnchor="middle" fill="#FFF9EE" fontSize="9.5" fontWeight="700">GET</text>
+            <text x="96" y="142" fill="#F8E4C5" fontFamily="monospace" fontSize="11">/api/reports/summary</text>
+            <text x="428" y="142" textAnchor="end" fill="#E6B45D" fontSize="10" fontWeight="600">Receptionist</text>
+          </g>
+        </svg>
+      );
+    case 'wavechat':
+      return (
+        <svg viewBox="0 0 560 250" className="w-full h-full object-cover" aria-hidden="true">
+          <rect width="560" height="250" fill="#F6D9B6" />
+          {/* Chat window */}
+          <g transform="translate(88,28)">
+            <rect width="384" height="194" rx="22" fill="#FFF9EE" stroke="#3A1D13" strokeWidth="2.8" />
+            {/* Header */}
+            <rect width="384" height="44" rx="22" fill="#3A1D13" />
+            <rect y="24" width="384" height="20" fill="#3A1D13" />
+            <circle cx="34" cy="22" r="10" fill="#E99A37" />
+            <text x="54" y="26" fill="#FFF9EE" fontSize="13" fontWeight="700">WaveChat · Live Socket.io</text>
+            <circle cx="352" cy="22" r="5" fill="#7EA04E" />
+            {/* Incoming bubble */}
+            <rect x="24" y="64" width="198" height="36" rx="16" fill="#F4C49B" opacity="0.65" />
+            <text x="40" y="86" fill="#3A1D13" fontSize="12" fontWeight="600">Hey! Are we shipping today?</text>
+            {/* Outgoing bubble */}
+            <rect x="134" y="110" width="226" height="36" rx="16" fill="#C94D20" />
+            <text x="152" y="132" fill="#FFF9EE" fontSize="12" fontWeight="600">Yes! Deployed with MongoDB ✓✓</text>
+            {/* Typing pill */}
+            <rect x="24" y="156" width="84" height="24" rx="12" fill="#F8E4C5" stroke="#71351F" strokeWidth="1.2" />
+            <circle cx="48" cy="168" r="3.5" fill="#C94D20" />
+            <circle cx="66" cy="168" r="3.5" fill="#E99A37" />
+            <circle cx="84" cy="168" r="3.5" fill="#71351F" opacity="0.5" />
+          </g>
         </svg>
       );
     case 'luxe':
@@ -203,7 +283,8 @@ function RetroForgeRadio({ activeIndex, onSelect }) {
           <svg viewBox="0 0 260 52" className="w-full h-auto" aria-hidden="true">
             <rect x="6" y="24" width="248" height="6" rx="3" fill="#5E2D1B" />
             {projects.map((p, idx) => {
-              const x = 22 + idx * 43;
+              const step = projects.length > 1 ? 216 / (projects.length - 1) : 0;
+              const x = 22 + idx * step;
               const isSelected = idx === activeIndex;
               return (
                 <g key={p.id}>
@@ -216,7 +297,12 @@ function RetroForgeRadio({ activeIndex, onSelect }) {
             })}
             {/* Active tuner indicator */}
             <motion.circle
-              animate={{ cx: 22 + activeIndex * 43 }}
+              animate={{
+                cx:
+                  22 +
+                  activeIndex *
+                    (projects.length > 1 ? 216 / (projects.length - 1) : 0),
+              }}
               transition={{ type: 'spring', stiffness: 320, damping: 28 }}
               cy="27"
               r="7.5"
@@ -229,7 +315,7 @@ function RetroForgeRadio({ activeIndex, onSelect }) {
       </div>
 
       {/* Quick channel buttons */}
-      <div className="mt-4 grid grid-cols-3 gap-2">
+      <div className="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-2">
         {projects.map((p, idx) => {
           const isCurrent = idx === activeIndex;
           return (
@@ -321,8 +407,8 @@ export default function ProjectsSection() {
             lately.
           </h2>
           <p className="mt-3 text-[16px] text-chocolate/75 leading-relaxed">
-            Six projects spanning AI travel planning, creator dashboards, MERN storefronts,
-            local discovery apps, and real client delivery.
+            Seven shipped builds spanning Gemini AI products, freelance full-stack &amp; NestJS
+            backends, real-time Socket.io chat, and Razorpay e-commerce.
           </p>
         </motion.div>
 
