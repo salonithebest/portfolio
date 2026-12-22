@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { MapPin, Sparkles, Video, GraduationCap, Briefcase } from 'lucide-react';
+import { MapPin, Sparkles, Video, GraduationCap } from 'lucide-react';
 import { profile } from '../data/portfolioData';
 import { PushPin } from './DecorativeElements';
 
@@ -150,13 +150,51 @@ export default function AboutSection() {
             </div>
 
             {/* Quick Snapshot Chips */}
-            <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3.5">
-              <div className="paper-card rounded-2xl p-4 flex items-start gap-3">
-                <div className="w-9 h-9 rounded-xl bg-burnt-orange/12 text-burnt-orange flex items-center justify-center shrink-0">
+            <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div className="paper-card rounded-2xl p-4 flex items-center gap-3.5">
+                <div className="w-14 h-11 rounded-xl bg-[#FFFDF8] border border-rust/12 flex items-center justify-center shrink-0 px-1.5">
+                  <img
+                    src="/logos/aqentiss.png"
+                    alt="Aqentiss (Palm Infotech)"
+                    className="max-h-9 w-auto object-contain mix-blend-multiply"
+                  />
+                </div>
+                <div>
+                  <p className="text-[10.5px] font-bold uppercase tracking-[0.1em] text-rust/75 m-0">
+                    Internship
+                  </p>
+                  <p className="text-[14px] font-bold text-chocolate m-0 mt-0.5">
+                    Palm Infotech (Aqentiss)
+                  </p>
+                  <p className="text-[12px] text-chocolate/65 m-0">6-mo On-site MERN Intern</p>
+                </div>
+              </div>
+
+              <div className="paper-card rounded-2xl p-4 flex items-center gap-3.5">
+                <div className="w-14 h-11 rounded-xl bg-[#FFFDF8] border border-rust/12 flex items-center justify-center shrink-0 px-1.5">
+                  <img
+                    src="/logos/reliance-industries.png"
+                    alt="Reliance Industries Limited"
+                    className="max-h-9 w-auto object-contain mix-blend-multiply"
+                  />
+                </div>
+                <div>
+                  <p className="text-[10.5px] font-bold uppercase tracking-[0.1em] text-rust/75 m-0">
+                    Training
+                  </p>
+                  <p className="text-[14px] font-bold text-chocolate m-0 mt-0.5">
+                    Reliance Industries
+                  </p>
+                  <p className="text-[12px] text-chocolate/65 m-0">Vocational Trainee, IT</p>
+                </div>
+              </div>
+
+              <div className="paper-card rounded-2xl p-4 flex items-center gap-3.5">
+                <div className="w-14 h-11 rounded-xl bg-burnt-orange/12 text-burnt-orange flex items-center justify-center shrink-0">
                   <GraduationCap className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-rust/75 m-0">
+                  <p className="text-[10.5px] font-bold uppercase tracking-[0.1em] text-rust/75 m-0">
                     Studying
                   </p>
                   <p className="text-[14px] font-bold text-chocolate m-0 mt-0.5">
@@ -166,27 +204,12 @@ export default function AboutSection() {
                 </div>
               </div>
 
-              <div className="paper-card rounded-2xl p-4 flex items-start gap-3">
-                <div className="w-9 h-9 rounded-xl bg-amber/20 text-rust flex items-center justify-center shrink-0">
-                  <Briefcase className="w-5 h-5" />
-                </div>
-                <div>
-                  <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-rust/75 m-0">
-                    Internship
-                  </p>
-                  <p className="text-[14px] font-bold text-chocolate m-0 mt-0.5">
-                    Palm Infotech
-                  </p>
-                  <p className="text-[12px] text-chocolate/65 m-0">6-mo On-site MERN</p>
-                </div>
-              </div>
-
-              <div className="paper-card rounded-2xl p-4 flex items-start gap-3">
-                <div className="w-9 h-9 rounded-xl bg-terracotta/15 text-burnt-orange flex items-center justify-center shrink-0">
+              <div className="paper-card rounded-2xl p-4 flex items-center gap-3.5">
+                <div className="w-14 h-11 rounded-xl bg-terracotta/15 text-burnt-orange flex items-center justify-center shrink-0">
                   <Video className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-rust/75 m-0">
+                  <p className="text-[10.5px] font-bold uppercase tracking-[0.1em] text-rust/75 m-0">
                     Creator
                   </p>
                   <p className="text-[14px] font-bold text-chocolate m-0 mt-0.5">

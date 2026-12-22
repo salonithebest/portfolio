@@ -133,9 +133,24 @@ export default function ExperienceSection() {
                       <h3 className="mt-2.5 font-serif font-bold text-[20px] sm:text-[22px] leading-snug text-chocolate m-0">
                         {item.title}
                       </h3>
-                      <p className="mt-1 text-[13.5px] font-semibold text-burnt-orange m-0">
-                        {item.org}
-                      </p>
+                      <div
+                        className={`mt-2 flex items-center gap-2.5 ${
+                          isLeft ? 'sm:justify-end' : 'sm:justify-start'
+                        }`}
+                      >
+                        {item.logo && (
+                          <span className="inline-flex items-center px-2 py-1 rounded-lg bg-[#FFFDF8] border border-rust/12 shrink-0">
+                            <img
+                              src={item.logo}
+                              alt={item.org}
+                              className="h-6 sm:h-7 w-auto object-contain mix-blend-multiply"
+                            />
+                          </span>
+                        )}
+                        <p className="text-[13.5px] font-semibold text-burnt-orange m-0">
+                          {item.org}
+                        </p>
+                      </div>
                       <p className="mt-2.5 text-[14.5px] leading-[1.68] text-chocolate/80 m-0">
                         {item.description}
                       </p>

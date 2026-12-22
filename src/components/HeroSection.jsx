@@ -163,6 +163,34 @@ export default function HeroSection({ introDone = true }) {
             <span>My Resume</span>
           </a>
         </motion.div>
+
+        {/* Subtle Experience Logo Strip */}
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.54, duration: 0.6 }}
+          className="mt-6 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3"
+        >
+          <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-rust/70 mr-1">
+            Experience
+          </span>
+          {profile.companies.map((company) => (
+            <div
+              key={company.name}
+              className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#FFF8EC]/80 border border-rust/18 backdrop-blur-sm shadow-[0_4px_12px_-8px_rgba(58,29,19,0.25)]"
+            >
+              <img
+                src={company.logo}
+                alt={company.name}
+                className="h-5 sm:h-6 w-auto object-contain mix-blend-multiply"
+              />
+              <span className="h-3.5 w-px bg-rust/20" aria-hidden="true" />
+              <span className="text-[11.5px] font-semibold text-chocolate/80 whitespace-nowrap">
+                {company.role}
+              </span>
+            </div>
+          ))}
+        </motion.div>
       </div>
 
       {/* Lower layer: Oversized background typography + Girl Developer Desk Illustration */}

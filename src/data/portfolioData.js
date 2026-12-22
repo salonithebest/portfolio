@@ -13,8 +13,21 @@ export const profile = {
     highlight: 'web apps.',
   },
   heroDescription:
-    "I rarely leave a UI detail unpolished or a stack idea untested. I'm drawn to building responsive MERN apps, exploring generative AI workflows, and turning complex dev concepts into fun, easy-to-follow videos — often shipping another repo along the way.",
+    "I'm a MERN stack developer & MCA student who trained at Reliance Industries and interned at Palm Infotech (Aqentiss). I love turning curious ideas into responsive web apps, exploring generative AI workflows, and teaching dev concepts along the way.",
   bgWord: 'Resourceful',
+
+  companies: [
+    {
+      name: 'Aqentiss (Palm Infotech)',
+      role: 'MERN Stack Intern',
+      logo: '/logos/aqentiss.png',
+    },
+    {
+      name: 'Reliance Industries',
+      role: 'Vocational Trainee, IT',
+      logo: '/logos/reliance-industries.png',
+    },
+  ],
 
   aboutHeading: 'So, who am I?',
   aboutParagraphs: [
@@ -25,10 +38,10 @@ export const profile = {
         ' and B.Sc. IT graduate (CGPA 8.7) from Surat, India who loves crafting responsive full-stack web applications with React, TypeScript, Node.js, Express, and MongoDB.',
     },
     {
-      before: 'After wrapping up a ',
-      mark: 'six-month on-site MERN internship',
+      before: 'I gained hands-on industry exposure through vocational IT training at ',
+      mark: 'Reliance Industries',
       after:
-        " at Palm Infotech, I'm exploring how generative AI can power practical, everyday products — starting with TripNest AI, selected in the Top 50 of Build AI For You 2026.",
+        " and a six-month on-site MERN internship at Palm Infotech (Aqentiss). Now I'm exploring how generative AI can power practical, everyday products — starting with TripNest AI, selected in the Top 50 of Build AI For You 2026.",
     },
     {
       before: 'Outside of code, I create educational videos as ',
@@ -215,7 +228,8 @@ export const journeyItems = [
     period: 'Jan 2026 – Jun 2026 · On-site',
     tag: 'Internship',
     title: 'MERN Stack Developer Intern',
-    org: 'Palm Infotech',
+    org: 'Palm Infotech (Aqentiss)',
+    logo: '/logos/aqentiss.png',
     description:
       'Built responsive React interfaces and reusable components integrated with REST APIs, implemented CRUD & auth flows, and tested/debugged across MongoDB, Express, React, and Node.',
     accent: 'terracotta',
@@ -246,7 +260,8 @@ export const journeyItems = [
     period: 'Industrial Training',
     tag: 'Training',
     title: 'Vocational Trainee, IT',
-    org: 'Reliance Industries',
+    org: 'Reliance Industries Limited',
+    logo: '/logos/reliance-industries.png',
     description:
       'Hands-on exposure to industrial IT databases, server setup, networking fundamentals, and process automation.',
     accent: 'chocolate',
